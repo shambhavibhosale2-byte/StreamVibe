@@ -1,0 +1,275 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 5%;
+  background: #0b0b0f;
+  border-bottom: 1px solid #ffffff15;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #e50914;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: #e50914;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+main {
+  padding: 40px 5%;
+}
+/* HERO SECTION */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  min-height: 500px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 60px 5%;
+  border-radius: 24px;
+  background: linear-gradient(
+    110deg,
+    #240b12,
+    #15151c,
+    #0b0b0f
+  );
+  border: 1px solid #ffffff10;
+}
+
+.featured-label {
+  color: #ff424b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 5vw, 76px);
+  line-height: 1.1;
+  margin: 20px 0;
+  font-weight: 900;
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #cccccc;
+  margin-bottom: 24px;
+}
+
+.hero-meta span:first-child {
+  color: #ffc107;
+}
+
+.hd-badge {
+  border: 1px solid #888;
+  padding: 3px 7px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.hero-content p {
+  color: #b8b8c0;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+.play-button {
+  display: inline-block;
+  background: #e50914;
+  color: white;
+  padding: 15px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.play-button:hover {
+  background: #ff2530;
+  transform: translateY(-3px);
+}
+
+.hero-video video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #000;
+  border-radius: 16px;
+  box-shadow: 0 15px 50px #0008;
+}
+
+.hero-video p {
+  color: #888;
+  font-size: 12px;
+  margin-top: 12px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+    gap: 30px;
+  }
+
+  .hero-meta {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+/* SHOW CATALOGUE */
+
+.show-section {
+  margin-top: 55px;
+  scroll-margin-top: 30px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  font-size: 28px;
+  font-weight: 700;
+  border-left: 4px solid #e50914;
+  padding-left: 14px;
+}
+
+.section-heading span {
+  color: #888;
+  font-size: 14px;
+}
+
+.show-row {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  padding: 12px 4px 24px;
+  scrollbar-width: thin;
+  scrollbar-color: #e50914 #17171c;
+}
+
+.show-card {
+  flex: 0 0 210px;
+  min-width: 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.show-card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+.poster-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #202027;
+  aspect-ratio: 2 / 3;
+}
+
+.poster-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rating-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #000c;
+  color: #ffc107;
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(transparent, #000);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.show-card:hover .card-overlay {
+  opacity: 1;
+}
+
+.show-info {
+  padding: 14px 2px;
+}
+
+.show-info h3 {
+  font-size: 17px;
+  margin-bottom: 7px;
+}
+
+.show-info p {
+  color: #999;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .show-card {
+    flex-basis: 150px;
+  }
+
+  .section-heading h2 {
+    font-size: 22px;
+  }
+
+  .show-row {
+    gap: 15px;
+  }
+}

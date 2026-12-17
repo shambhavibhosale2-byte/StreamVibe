@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Exclude downloaded TV show posters
+/public/posters/
+

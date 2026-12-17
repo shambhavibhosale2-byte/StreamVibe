@@ -1,16 +1,90 @@
-# React + Vite
+# StreamVibe — Interactive Media & Video Streaming Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+StreamVibe is a Netflix-inspired media browsing application
+developed using React and Vite as part of my four-week
+React Frontend Development Internship at SkillMe.
 
-Currently, two official plugins are available:
+## Week 1 — Show Catalogue with Components & Props
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Features
 
-## React Compiler
+- Cinematic dark-themed user interface
+- Featured hero section with a playable sample video
+- Catalogue of 12 popular TV shows
+- Reusable React components
+- Genre-based show categories
+- Horizontally scrolling show cards
+- Show ratings and release years
+- Interactive hover animations
+- Responsive layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Git and GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## React Concepts Implemented
+
+- Functional components
+- Props
+- JSX
+- List rendering using map()
+- Array filtering
+- Unique keys
+- Component reusability
+
+## Project Structure
+
+src/
+  components/
+    Navbar.jsx
+    Hero.jsx
+    ShowCard.jsx
+    ShowRow.jsx
+  data/
+    shows.js
+  App.jsx
+  App.css
+  index.css
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
+
+## Upcoming Features
+
+- Interactive genre filtering
+- Show details modal
+- Personal watchlist
+- TVMaze API integration
+- React Router
+- Personal star ratings
+- Live deployment
+
+## Media Credits
+
+Poster images sourced through TVMaze.
+Sample video sourced from MDN's CC0 video examples.
+The sample video is not an official TV show trailer.
+Catalogue ratings are illustrative.
+
+## Developer
+
+Shambhavi Bhosale
+
+React Frontend Development Intern at SkillMe
+
+Developed for educational and portfolio purposes.
