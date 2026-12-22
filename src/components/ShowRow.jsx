@@ -1,6 +1,13 @@
 import ShowCard from './ShowCard'
 
-function ShowRow({ title, shows, id }) {
+function ShowRow({
+  title,
+  shows,
+  id,
+  onShowClick,
+  onToggleWatchlist,
+  isInWatchlist
+}) {
   return (
     <section className="show-section" id={id}>
       <div className="section-heading">
@@ -10,7 +17,13 @@ function ShowRow({ title, shows, id }) {
 
       <div className="show-row">
         {shows.map((show) => (
-          <ShowCard key={show.id} show={show} />
+          <ShowCard
+            key={show.id}
+            show={show}
+            onShowClick={onShowClick}
+            onToggleWatchlist={onToggleWatchlist}
+            isInWatchlist={isInWatchlist}
+          />
         ))}
       </div>
     </section>

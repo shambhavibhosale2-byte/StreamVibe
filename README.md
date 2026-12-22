@@ -88,3 +88,43 @@ Shambhavi Bhosale
 React Frontend Development Intern at SkillMe
 
 Developed for educational and portfolio purposes.
+## Week 2 – Genre Filters, Details & Watchlist
+
+### Features Implemented
+
+- Interactive genre filtering using React useState.
+- Dynamic show catalogue based on selected genres.
+- Cinematic show details modal with blurred background.
+- Add and remove shows from a personal watchlist.
+- Real-time watchlist counter in the navigation bar.
+- Shared watchlist state across multiple components.
+- Duplicate prevention and empty watchlist handling.
+- Keyboard support for opening and closing show details.
+- Responsive interface with smooth hover animations.
+
+### React Concepts Applied
+
+- useState Hook
+- useEffect Hook
+- Event Handling
+- Conditional Rendering
+- Lifting State Up
+- Passing Functions Through Props
+- Dynamic Array Filtering
+
+### Testing and Validation
+
+- Functional testing completed.
+- ESLint validation passed.
+- Production build completed successfully.
+
+### Upcoming Week 3 Features
+
+- Live TV show data using TVMaze API.
+- Dynamic show search.
+- React Router navigation.
+- Individual show details pages.
+
+Note: Watchlist data is currently stored in React state
+and resets on page refresh. Persistent storage will be
+implemented in Week 4.

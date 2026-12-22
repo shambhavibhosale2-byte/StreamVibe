@@ -273,3 +273,345 @@ html {
     gap: 15px;
   }
 }
+/* Week 2 - Genre Filters */
+
+.genre-filter {
+  padding: 30px 0 10px;
+}
+
+.genre-filter h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.genre-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.genre-btn {
+  padding: 12px 24px;
+  background: #1c1c24;
+  color: #bdbdc5;
+  border: 1px solid #35353f;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.genre-btn:hover {
+  background: #292932;
+  color: white;
+  border-color: #e50914;
+  transform: translateY(-2px);
+}
+
+.genre-btn.active {
+  background: #e50914;
+  color: white;
+  border-color: #e50914;
+  box-shadow: 0 4px 15px rgba(229, 9, 20, 0.3);
+}
+
+.genre-btn:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .genre-btn {
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+
+  .genre-buttons {
+    gap: 8px;
+  }
+}
+/* Week 2 - Show Details Modal */
+
+.show-card {
+  cursor: pointer;
+}
+
+.show-card:focus-visible {
+  outline: 2px solid #e50914;
+  outline-offset: 4px;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.show-modal {
+  position: relative;
+  display: flex;
+  width: 850px;
+  max-width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #18181f;
+  border: 1px solid #33333d;
+  border-radius: 20px;
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.6);
+  animation: modalOpen 0.3s ease;
+}
+
+.modal-poster {
+  width: 38%;
+  object-fit: cover;
+  border-radius: 20px 0 0 20px;
+}
+
+.modal-content {
+  flex: 1;
+  padding: 45px 35px;
+}
+
+.modal-label {
+  color: #e50914;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.modal-content h2 {
+  color: white;
+  font-size: 36px;
+  margin: 18px 0;
+}
+
+.modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #bdbdc5;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.modal-description {
+  color: #ccccd4;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #303038;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 2;
+  transition: background 0.3s ease;
+}
+
+.modal-close:hover {
+  background: #e50914;
+}
+
+.modal-back-btn {
+  padding: 13px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #e50914;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.modal-back-btn:hover {
+  background: #b20710;
+}
+
+@keyframes modalOpen {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Mobile responsive modal */
+
+@media (max-width: 600px) {
+  .show-modal {
+    flex-direction: column;
+  }
+
+  .modal-poster {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    background: #101014;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .modal-content {
+    padding: 25px;
+  }
+
+  .modal-content h2 {
+    font-size: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .show-modal {
+    animation: none;
+  }
+}
+/* Week 2 - Watchlist Styling */
+
+.watchlist-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #24242d;
+  color: #ffffff;
+  border: 1px solid #41414b;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.watchlist-btn:hover {
+  background: #34343e;
+  border-color: #e50914;
+  transform: translateY(-2px);
+}
+
+.watchlist-btn.added {
+  background: #e50914;
+  border-color: #e50914;
+  color: white;
+}
+
+.watchlist-btn.added:hover {
+  background: #b20710;
+}
+
+.watchlist-btn:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+/* My Watchlist Section */
+
+.watchlist-section {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.empty-watchlist {
+  padding: 30px;
+  background: #16161d;
+  border: 1px dashed #41414b;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.empty-watchlist h2 {
+  color: white;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.empty-watchlist p {
+  color: #a0a0ab;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .empty-watchlist {
+    padding: 20px;
+  }
+
+  .watchlist-btn {
+    font-size: 12px;
+    padding: 9px 12px;
+  }
+}
+/* Modal Watchlist Actions */
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.modal-actions .watchlist-btn {
+  width: auto;
+  margin-top: 0;
+  padding: 13px 20px;
+}
+
+@media (max-width: 600px) {
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .modal-actions button {
+    width: 100%;
+  }
+}
+/* Week 2 - Navbar Watchlist Counter */
+
+.nav-watchlist {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.watchlist-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  background: #e50914;
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nav-watchlist:hover {
+  color: #e50914;
+}
+
+#watchlist {
+  scroll-margin-top: 100px;
+}
