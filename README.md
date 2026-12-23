@@ -128,3 +128,47 @@ Developed for educational and portfolio purposes.
 Note: Watchlist data is currently stored in React state
 and resets on page refresh. Persistent storage will be
 implemented in Week 4.
+
+## Week 3 – Live API Integration & Dynamic Routing
+
+Successfully enhanced StreamVibe by integrating real-world TV show data and implementing dynamic page navigation.
+
+### Features Implemented
+
+- Integrated the TVMaze REST API for dynamic TV show data.
+- Implemented asynchronous data fetching using React useEffect and Fetch API.
+- Developed API-powered TV show search functionality.
+- Added dynamic show details pages using React Router and useParams.
+- Implemented loading, error and empty-result states.
+- Added fallback placeholders for missing or broken poster images.
+- Integrated watchlist functionality across catalogue, search results and individual show pages.
+- Enhanced genre-based filtering and responsive UI design.
+- Implemented a custom 404 page for invalid routes.
+
+### Technologies Used
+
+- React.js
+- Vite
+- React Router DOM
+- TVMaze REST API
+- JavaScript ES6+
+- CSS3
+- Git & GitHub
+
+### Code Quality
+
+- ESLint validation passed.
+- Production build completed successfully.
+
+### Current Limitations
+
+- Watchlist data is temporarily stored in React state.
+- Watchlist persistence and global Context API integration are planned for Week 4.
+- The featured video is a sample preview, not an official TV show trailer.
+
+### Development Status
+
+- [x] Week 1 – Show Catalogue and Reusable Components
+- [x] Week 2 – Genre Filters, Show Details and Watchlist
+- [x] Week 3 – Live API Integration and Dynamic Routing
+- [ ] Week 4 – Context API, Ratings, Persistence and Deployment

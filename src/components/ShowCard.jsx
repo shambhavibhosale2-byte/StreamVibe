@@ -1,9 +1,12 @@
+import { useState } from 'react'
+
 function ShowCard({
   show,
   onShowClick,
   onToggleWatchlist,
   isInWatchlist
 }) {
+  const [imageFailed, setImageFailed] = useState(false)
   const added = isInWatchlist(show.id)
 
   return (
@@ -21,11 +24,20 @@ function ShowCard({
           }
         }}
       >
-        <img
-          src={show.poster}
-          alt={show.title}
-          loading="lazy"
-        />
+        {show.poster && !imageFailed ? (
+          <img
+            src={show.poster}
+            alt={show.title}
+            loading="lazy"
+            onError={() => setImageFailed(true)}
+          />
+        ) : (
+          <div className="poster-placeholder">
+            <span>🎬</span>
+            <p>{show.title}</p>
+            <p>No poster available</p>
+          </div>
+        )}
 
         <span className="rating-badge">
           ★ {show.rating}

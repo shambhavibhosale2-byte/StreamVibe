@@ -615,3 +615,349 @@ html {
 #watchlist {
   scroll-margin-top: 100px;
 }
+/* Week 3 - API Loading and Error States */
+
+.loading-state,
+.error-state {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 30px;
+  text-align: center;
+  background: #16161d;
+  border: 1px solid #303039;
+  border-radius: 16px;
+  margin: 30px 0;
+}
+
+.loading-state h2,
+.error-state h2 {
+  color: white;
+  font-size: 24px;
+}
+
+.loading-state p,
+.error-state p {
+  color: #a0a0ab;
+  font-size: 15px;
+}
+
+.loading-state::before {
+  content: '';
+  width: 42px;
+  height: 42px;
+  border: 4px solid #33333d;
+  border-top-color: #e50914;
+  border-radius: 50%;
+  animation: loadingSpin 0.8s linear infinite;
+}
+
+@keyframes loadingSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error-state {
+  border-color: #e50914;
+}
+
+/* Missing Poster Placeholder */
+
+.poster-placeholder {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background: linear-gradient(
+    135deg,
+    #24242d,
+    #111116
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #a0a0ab;
+  text-align: center;
+  padding: 15px;
+}
+
+.poster-placeholder span {
+  font-size: 40px;
+}
+
+.poster-placeholder p {
+  font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-state::before {
+    animation: none;
+  }
+}
+/* Week 3 - TV Show Search */
+
+.search-section {
+  margin: 35px 0;
+  padding: 30px;
+  background: #16161d;
+  border: 1px solid #303039;
+  border-radius: 16px;
+}
+
+.search-section h2 {
+  color: white;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.search-section p {
+  color: #a0a0ab;
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+
+.search-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 180px;
+  padding: 15px 20px;
+  background: #101014;
+  color: white;
+  border: 1px solid #41414b;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #e50914;
+}
+
+.search-input::placeholder {
+  color: #888892;
+}
+
+.search-btn,
+.clear-search-btn {
+  padding: 14px 25px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-btn {
+  background: #e50914;
+  color: white;
+  border: none;
+}
+
+.search-btn:hover:not(:disabled) {
+  background: #b20710;
+}
+
+.search-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.clear-search-btn {
+  background: #292932;
+  color: white;
+  border: 1px solid #41414b;
+}
+
+.clear-search-btn:hover {
+  background: #383842;
+}
+
+@media (max-width: 600px) {
+  .search-section {
+    padding: 20px;
+  }
+
+  .search-section h2 {
+    font-size: 21px;
+  }
+
+  .search-input {
+    flex-basis: 100%;
+  }
+
+  .search-btn,
+  .clear-search-btn {
+    flex: 1;
+  }
+}
+/* Week 3 - Individual Show Details Page */
+
+.show-page {
+  min-height: 80vh;
+  padding: 40px 0;
+}
+
+.back-link {
+  display: inline-block;
+  color: #c5c5cc;
+  text-decoration: none;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  color: #e50914;
+}
+
+.show-page-container {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 40px;
+  background: #16161d;
+  border: 1px solid #303039;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.show-page-poster img {
+  width: 100%;
+  border-radius: 15px;
+  display: block;
+}
+
+.show-page-content h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  color: white;
+  margin: 15px 0;
+}
+
+.show-page-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  color: #b5b5be;
+  margin-bottom: 20px;
+}
+
+.show-page-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.show-page-genres span {
+  background: #292932;
+  border: 1px solid #41414b;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-size: 13px;
+}
+
+.show-page-content h2 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.show-page-description {
+  color: #c5c5cc;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.show-page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.show-page-actions button,
+.show-page-actions a {
+  padding: 14px 22px;
+  text-decoration: none;
+}
+
+.show-page-credit {
+  margin-top: 25px;
+  color: #a0a0ab;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .show-page-container {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 25px;
+  }
+
+  .show-page-poster {
+    max-width: 280px;
+    margin: auto;
+  }
+}
+/* Week 3 - Final UI Improvements */
+
+.navbar .logo {
+  text-decoration: none;
+}
+
+.show-page-actions {
+  align-items: center;
+}
+
+.show-page-actions .watchlist-btn {
+  width: auto;
+  min-width: 200px;
+  margin: 0;
+}
+
+.show-page-actions .modal-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer {
+  background: #101014;
+  border-top: 1px solid #292932;
+  padding: 35px 20px;
+  margin-top: 40px;
+  text-align: center;
+  color: #a0a0ab;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.footer a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .show-page-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .show-page-actions .watchlist-btn {
+    width: 100%;
+  }
+}
